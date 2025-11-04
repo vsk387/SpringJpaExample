@@ -2,7 +2,6 @@ package com.vish.springboot.cruddemo.rest;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ObjectNode;
-import com.vish.springboot.cruddemo.dao.CommunityCharacterDAO;
 import com.vish.springboot.cruddemo.entity.CommunityCharacter;
 import com.vish.springboot.cruddemo.service.CommunityCharacterService;
 import com.vish.springboot.cruddemo.service.CommunityCharacterServiceImpl;
@@ -40,7 +39,7 @@ public class CommunityCharacterRestController {
 
         if(theCommunityCharacter==null)
         {
-            throw new RuntimeException("Employee Id not found :( ");
+            throw new RuntimeException("Community Character Id not found :( ");
         }
 
         return theCommunityCharacter;
